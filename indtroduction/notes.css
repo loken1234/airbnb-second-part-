@@ -1,0 +1,95 @@
+*{
+    padding : 0 ;
+    margin : 0 ;
+    box-sizing : border-box ;
+}
+
+#main{
+    width : 100% ;
+    min-height : 100vh ;
+    padding-bottom : 30px ;
+    background-color : aqua ;
+    display : flex ;
+    flex-wrap : wrap ;
+}
+
+
+  .navbar {
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.5);
+  }
+  .navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 18px;
+    font-weight: bold;
+  }
+  .navbar a:hover {
+    text-decoration: underline;
+  }
+  .container {
+    margin-top: 100px;
+  }
+  .btn {
+    display: inline-block;
+    background: white;
+    color: #2575fc;
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+  }
+  .btn:hover {
+    background: #f1f1f1;
+  }
+  
+
+#addBtn{
+    position : fixed ;
+    right : 10px ;
+    top : 10px ;
+    background-color : black ;
+    color : white ;
+    padding : 10px ;
+    border : 0 ;
+    outline : 0 ;
+    border-radius : 10px ;
+}
+
+.note{
+    width : 400px ;
+    height : 400px ;
+    background-color : white ;
+    margin : 15px ;
+    margin-top : 30px ;
+}
+
+.tool{
+    width : 100% ;
+    background-color : black ;
+    color : white ;
+    padding : 5px ;
+    display : flex ;
+    justify-content : end ;
+}
+
+.tool i{
+    padding : 5px ;
+    cursor : pointer ;
+}
+
+.note textarea {
+    border : none ;
+    width : 100% ;
+    height : 100% ;
+    resize : none ;
+    padding : 10px ;
+    font-size : 18px ;
+}
+
+

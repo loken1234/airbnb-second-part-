@@ -1,0 +1,198 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-image: url('https://img.pikbest.com/wp/202344/rainy-day-background-aesthetic-water-texture-through-a-cloudy-window_9926456.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #ffffff;
+}
+
+/* Header CSS */
+header {
+    background: linear-gradient(90deg, #4facfe, #00f2fe);
+    color: #fff;
+    padding: 20px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    animation: slideDown 0.5s ease-in-out;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-100%);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+header h1 {
+    font-size: 24px;
+    margin: 0;
+    font-weight: bold;
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+}
+
+header nav ul li {
+    display: inline;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: background 0.3s, color 0.3s;
+    border-radius: 5px;
+}
+
+header nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #000;
+}
+
+/* Background and Content Section */
+.background {
+    margin-top: 100px;
+    background: rgba(255, 255, 255, 0.1); /* Semi-transparent overlay */
+    backdrop-filter: blur(10px); /* Glassmorphism effect */
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    max-width: 800px;
+    width: 90%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.memories-container h1 {
+    font-size: 3em;
+    color: #f4f4f4;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.memories-container p {
+    font-size: 1.3em;
+    line-height: 1.8;
+    color: black ;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+    margin-bottom: 30px;
+}
+
+/* Add animation to the section */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.background {
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+
+.memories-container button {
+    background-color: #00f2fe;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+    margin-top: 20px;
+}
+
+.memories-container button:hover {
+    background-color: #4facfe;
+    transform: scale(1.1);
+}
+
+/* Footer CSS */
+footer {
+    margin-top: 50px;
+    background-color: #212529;
+    color: #f8f9fa;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 15px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-section h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #0d6efd;
+}
+
+.footer-section p,
+.footer-section nav a {
+    color: #adb5bd;
+    font-size: 14px;
+    text-decoration: none;
+    margin-bottom: 10px;
+    display: block;
+    transition: color 0.3s;
+}
+
+.footer-section nav a:hover {
+    color: #f8f9fa;
+}
+
+.social-media a {
+    color: #adb5bd;
+    margin-right: 10px;
+}
+
+.social-media a:hover {
+    color: #f8f9fa;
+}
+
+.footer-bottom {
+    background-color: #343a40;
+    color: #adb5bd;
+    padding: 10px 0;
+    text-align: center;
+}

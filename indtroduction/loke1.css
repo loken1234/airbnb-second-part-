@@ -1,0 +1,89 @@
+/* Consolidated main heading style */
+#mainheading {
+    width: 100%;
+    background-color: red;
+    text-align: center;
+    font-size: 3rem;
+}
+
+/* Correct container class name */
+.container {
+    width: 100vw;
+    min-height: 100vh;
+}
+
+/* Table styling for header section */
+#table1 tr {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+#table1 tr td ul {
+    display: grid;
+    grid-template-rows: repeat(5, 1fr);
+    min-height: 20rem;
+}
+
+#table1 tr td ul li a {
+    text-decoration: none;
+    font-size: 2rem;
+    color: black;
+}
+
+/* Image styling */
+img {
+    height: 20rem;
+}
+
+/* About section heading styling */
+#heading2 {
+    width: 100vw;
+    background-color: red;
+    text-align: center;
+    font-size: 2rem;
+}
+
+/* Paragraph styling */
+p {
+    font-size: 20px;
+    letter-spacing: 2px;
+    text-align: justify;
+    padding: 15px;
+    color: black;
+}
+
+/* Main section styling */
+.mainsection {
+    display: grid;
+    grid-template-rows: repeat(5, auto); /* Creates 5 rows sized by content */
+    gap: 2rem;  /* Reduced gap from 5rem to 2rem */
+    background-color: blue;
+}
+
+/* Global div styling */
+div {
+    text-align: center;
+    font-size: 20px;
+}
+
+/* Section styling for various media sections */
+.additionmediasection,
+.dsasection,
+.roadmapsection,
+.operatingsection,
+.dbmssection,
+.webdevolopnmentsection {
+    font-size: 30px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);  /* Corrected grid column syntax */
+    place-items: center;
+    gap: 1rem; /* Optional: adjust gap between items in these sections */
+}
+
+/* Box styling for individual media items */
+.div {
+    background-color: green;
+    height: 400px;
+    width: 400px;
+}
